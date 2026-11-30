@@ -21,13 +21,12 @@ This page outlines the protocols and workflows for managing our chapter’s webs
 
 ## Admin Portal
 
-Go to the Chapter website's admin login page and enter your credentials.
-
 ::: callout-note
 The admin login portal is maintained by the ISMRM Central Office. Please contact the ISMRM IT & Web Coordinator if you need the current login URL.
 :::
 
-3.  After logging in, you will see the WordPress dashboard. Use the left-hand menu to navigate to Pages, Posts, or other sections as needed.
+1. Go to the Chapter website's admin login page and enter your credentials.
+2. After logging in, you will see the WordPress dashboard. Use the left-hand menu to navigate to Pages, Posts, or other sections as needed.
 
 ## Global Elements
 
