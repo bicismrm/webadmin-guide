@@ -21,11 +21,10 @@ This page outlines the protocols and workflows for managing our chapter’s webs
 
 ## Admin Portal
 
-1.  Go to the admin login page: <https://bic.ismrm.org/wp-login.php>
-2.  Enter your credentials.
+Go to the Chapter website's admin login page and enter your credentials.
 
 ::: callout-note
-If you are unsure of your credentials or experience login issues, contact the ISMRM IT & Web Coordinator.
+The admin login portal is maintained by the ISMRM Central Office. Please contact the ISMRM IT & Web Coordinator if you need the current login URL.
 :::
 
 3.  After logging in, you will see the WordPress dashboard. Use the left-hand menu to navigate to Pages, Posts, or other sections as needed.
