@@ -13,3 +13,4 @@
 - Summer 2025 Semester Seminars, https://www.ismrm.org/british/2025-bic-edu-summer.htm
 - Autumn 2025 Semester Seminars, https://www.ismrm.org/british/2025-bic-edu-autumn.htm
 - Winter 2026 Semester Seminars, https://www.ismrm.org/british/2026-bic-edu-winter.htm
+- Autumn 2026 Semester Seminars, https://www.ismrm.org/british/2026-bic-edu-autumn.htm
